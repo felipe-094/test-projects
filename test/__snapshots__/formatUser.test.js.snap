@@ -1,0 +1,9 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`formatea usuario correctamente 1`] = `
+{
+  "displayName": "Luis Felipe",
+  "email": "luis@gmail.com",
+  "initials": "LF",
+}
+`;
